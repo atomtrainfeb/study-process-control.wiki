@@ -1,1 +1,1 @@
-[英语家教笔记整理(English_Home_Teaching)](https://github.com/atomtrainfeb/study-process-control/wiki/English_Home_Teaching)(English_Home_Teaching)
+[英语家教笔记整理(English_Home_Teaching)](https://github.com/atomtrainfeb/study-process-control/wiki/English_Home_Teaching)
