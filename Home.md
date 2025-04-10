@@ -1,3 +1,3 @@
-**学习笔记整理入口**
+**学习笔记整理入口：**
 1. [英语家教笔记整理(English_Home_Teaching)](https://github.com/atomtrainfeb/study-process-control/wiki/English_Home_Teaching)
 2. [英语音标学习笔记(English_Phonetic_Symbols)](https://github.com/atomtrainfeb/study-process-control/wiki/English_Phonetic_Symbols)
