@@ -1,1 +1,1 @@
-customer sidebar
+customers info
