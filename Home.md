@@ -1,5 +1,5 @@
 **计划看板入口：**
-[【超级DZH】初二下期中复习](https://github.com/users/atomtrainfeb/projects/1/views/2)
+* [【超级DZH】初二下期中复习](https://github.com/users/atomtrainfeb/projects/1/views/2)
 
 **笔记整理入口：**
 1. [英语-音标学习笔记(English_Phonetic_Symbols)](https://github.com/atomtrainfeb/study-process-control/wiki/English_Phonetic_Symbols)
