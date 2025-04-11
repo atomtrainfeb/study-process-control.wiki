@@ -1,6 +1,6 @@
-**学习计划看板入口：**
+**计划看板入口：**
 [【超级DZH】初二下期中复习](https://github.com/users/atomtrainfeb/projects/1/views/2)
 
-**学习笔记整理入口：**
+**笔记整理入口：**
 1. [英语-音标学习笔记(English_Phonetic_Symbols)](https://github.com/atomtrainfeb/study-process-control/wiki/English_Phonetic_Symbols)
 2. [英语-家教笔记整理(English_Home_Teaching)](https://github.com/atomtrainfeb/study-process-control/wiki/English_Home_Teaching)
