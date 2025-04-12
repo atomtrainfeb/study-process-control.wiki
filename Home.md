@@ -24,4 +24,5 @@
 * [文章(014) A School Concert](https://github.com/atomtrainfeb/study-process-control/wiki/014-A-School-Concert)
 * [文章(015) An Unforgettable Trip to the Mountains](https://github.com/atomtrainfeb/study-process-control/wiki/015-An-Unforgettable-Trip-to-the-Mountains)
 
-
+**复习计划手稿：**
+![微信图片_20250412172826_4](https://github.com/user-attachments/assets/45841a3c-e17b-4da3-a5ae-b9bd0dc4fd43)
