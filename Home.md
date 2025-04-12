@@ -14,5 +14,5 @@
 * [文章(006) A Rainy Day Adventure](https://github.com/atomtrainfeb/study-process-control/wiki/006-A-Rainy-Day-Adventure)
 * [文章(007) The Broken Bicycle](https://github.com/atomtrainfeb/study-process-control/wiki/007-The-Broken-Bicycle)
 * [文章(008) A Day at the Zoo](https://github.com/atomtrainfeb/study-process-control/wiki/008-A-Day-at-the-Zoo)
-* [文章(009)]()
-* [文章(010)]()
+* [文章(009) A Rainy School Day](https://github.com/atomtrainfeb/study-process-control/wiki/009-A-Rainy-School-Day)
+* [文章(010) A Fun Sports Day]()
