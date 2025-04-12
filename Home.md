@@ -1,3 +1,4 @@
+![微信图片_20250412172642_3](https://github.com/user-attachments/assets/e19d602d-0bfa-4179-b1a9-459bf48a1191)
 **计划看板入口：**
 * [【超级DZH】初二下期中复习](https://github.com/users/atomtrainfeb/projects/1/views/2)
 
