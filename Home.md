@@ -10,7 +10,7 @@
 * [文章(002) A Camping Adventure](https://github.com/atomtrainfeb/study-process-control/wiki/002-A-Camping-Adventure)
 * [文章(003) A School Science Fair](https://github.com/atomtrainfeb/study-process-control/wiki/003-A-School-Science-Fair)
 * [文章(004) A Day at the Beach](https://github.com/atomtrainfeb/study-process-control/wiki/004--A-Day-at-the-Beach)
-* [文章()](https://github.com/atomtrainfeb/study-process-control/wiki/004--A-Day-at-the-Beach)
+* [文章()]()
 * [文章()]()
 * [文章()]()
 * [文章()]()
