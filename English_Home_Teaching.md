@@ -1,7 +1,7 @@
 **英语家教笔记整理**
 >  原始文档: [悠悠笔记.docx](https://github.com/user-attachments/files/19719699/default.docx)
 
-**语法**
+## 语法
 
 * 人称代词
 1. 第一人称 我、我们  I  We   me, us
@@ -91,6 +91,14 @@
    系动词后直接＋形容词
 
    感官动词：look, sound, smell, taste, feel
+
+***
+
+## 单词和固定搭配
+
+***
+
+## 经典例题
 
  
 
