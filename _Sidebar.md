@@ -1,7 +1,4 @@
 ## [DZH的学习笔记主页](https://github.com/atomtrainfeb/study-process-control/wiki)
-
-***
-
 **为期三周，重点是英语，加油！
 为期中考试努力!** 
 
