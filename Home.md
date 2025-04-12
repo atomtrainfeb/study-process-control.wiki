@@ -11,7 +11,7 @@
 * [文章(003) A School Science Fair](https://github.com/atomtrainfeb/study-process-control/wiki/003-A-School-Science-Fair)
 * [文章(004) A Day at the Beach](https://github.com/atomtrainfeb/study-process-control/wiki/004--A-Day-at-the-Beach)
 * [文章(005) The Lost Dog](https://github.com/atomtrainfeb/study-process-control/wiki/005-The-Lost-Dog)
-* [文章(006)]
+* [文章(006)]()
 * [文章(007)]()
 * [文章(008)]()
 * [文章(009)]()
