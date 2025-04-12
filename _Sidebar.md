@@ -1,4 +1,5 @@
 ### [-> DZH的学习笔记主页(Home)](https://github.com/atomtrainfeb/study-process-control/wiki)
+### [-> DZH复习任务看板入口](https://github.com/users/atomtrainfeb/projects/1/views/2)
 
 ***
 
