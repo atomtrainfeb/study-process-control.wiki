@@ -1,7 +1,7 @@
 ![微信图片_20250412173329_5](https://github.com/user-attachments/assets/51854a85-38e3-4dfb-9da0-1f5a25d51a00)
 
 **重要信息入口：**
-* [【超级DZH】初二下期中复习](https://github.com/users/atomtrainfeb/projects/1/views/2)
+* [【超级DZH】初二下期中复习任务看板入口](https://github.com/users/atomtrainfeb/projects/1/views/2)
 * [【超级DZH】初二下英语复习计划梳理](https://github.com/atomtrainfeb/study-process-control/wiki/%E3%80%90%E8%B6%85%E7%BA%A7DZH%E3%80%91%E5%88%9D%E4%BA%8C%E4%B8%8B%E5%A4%8D%E4%B9%A0%E8%AE%A1%E5%88%92%E6%A2%B3%E7%90%86%E5%86%85%E5%AE%B9)
 
 ***
