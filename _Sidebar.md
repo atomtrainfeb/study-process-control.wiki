@@ -1,4 +1,4 @@
-**[DZH的学习笔记主页](https://github.com/atomtrainfeb/study-process-control/wiki)**
+## [DZH的学习笔记主页](https://github.com/atomtrainfeb/study-process-control/wiki)
 
 ***
 
@@ -13,5 +13,3 @@
 1. 背单词要进行白纸的遮挡自测。
 2. 遮挡中文和遮挡英文都要能反映出来。
 3. 反映不出来的要作标记。
-
-***
