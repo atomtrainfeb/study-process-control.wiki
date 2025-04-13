@@ -21,3 +21,4 @@
 ## That evening, we ate dinner again—banana bread this time. "This costs less than buying food at a store," Dad said, checking the bill. After dinner, we sang songs until the moon rose. "Goodbye, forest," I said as we packed up the next day. "We’ll come back soon."
 
 ## On the train home, I thought about the trip. "It was a lot of fun," I told Tom, "even with the rain." He nodded, his eyes bright. "Next time, let’s bring more friends," he said, and I knew our next adventure would be just as great.
+[010.txt](https://github.com/user-attachments/files/19723016/010.txt)
