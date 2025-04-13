@@ -117,20 +117,20 @@
     while只接长动作
     when只接短动作
 ```
-* 主将从现
-
-   if 引导的条件状语从句，主句用将来时，从句用一般现在时。“主将从现”
-
-   例句:If you study hard, you will get good grades.
-
-* 系动词
-
-   be动词、感官动词、get, become, remain
-
-   系动词后直接＋形容词
-
-   感官动词：look, sound, smell, taste, feel
-
+**主将从现**
+```
+    if 引导的条件状语从句，主句用将来时，从句用一般现在时。“主将从现”
+    例句:If you study hard, you will get good grades.
+```
+**系动词**
+```
+    说明主语的身份，性质和状态等，只有主动形式
+    1.be动词：am is are was were 
+    2.感官系动词：look sound smell taste feel
+    3.变化系动词：become get grow turn go
+    4.持续系动词：keep stay remain
+    5.表象系动词：seem appear
+```
 ***
 
 ## 单词和固定搭配
