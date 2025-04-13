@@ -37,50 +37,52 @@
 **时间介词**
 
 1. in+ 年，月，季节，早，中，晚
-
-  （in 2024,  in November,  in autumn）
-
+```
+    （in 2024,  in November,  in autumn）
+```
 2. on+ 在具体某一天, 星期， 有修饰词的某一个早/中/晚
-
-   (on Monday,on a cold morning)
-
+```
+     (on Monday,on a cold morning)
+```
 3. at+ 点钟前，或者固定搭配
-   
-   (at 7pm,at night)
-
+``` 
+     (at 7pm,at night)
+```
 4. before/after+ 时间段或时间点，意为“在......之前/后”
-
-  （before two o'clock,after 3 days)
-
+```
+    （before two o'clock,after 3 days)
+```
 5. during+ 时间段,意为“在......期间”
-
-  （during my childhood)
-
+```
+    （during my childhood)
+```
 6. for+ 时间段，意为“持续多久”，通常用于完成时
-  （for ten years)
-
+```
+    （for ten years)
+```
 7. since+ 时间点，意为“自从......"，常用于完成时
-
-  （siance 1995)
-
+```
+    （siance 1995)
+```
 **地点介词**
-
-1. at+ 小地点
-2. in+ 大地点
-3. on 一般指与面有接触 
-
+```
+    1. at+ 小地点
+    2. in+ 大地点
+    3. on 一般指与面有接触 
+```
 **方位介词**
-
-1. over 在......正上方 2. under 在......正下方
-3. above 在......上方 4. below 在......下方
-5. on 在上面（有接触）6. beneath 在下面（有接触）
-7. on the left 在左边 8. on the right 在右边
-9. in front of 在前面（外部）10. in the front of 在前面（内部）
-11. behind 在后面（外部）12. at the back 在后面（内部）
-13. inside 在里面 14. putside 在外面
-15. next to 紧挨着
-16. near 附近
-17. beside 在旁边
+```
+    01. over 在......正上方        under 在......正下方
+    02. above 在......上方         below 在......下方
+    03. on 在上面（有接触）         beneath 在下面（有接触）
+    04. on the left 在左边         on the right 在右边
+    05. in front of 在前(外部)     in the front of 在前面（内部）
+    06. behind 在后面(外部)        at the back 在后面（内部）
+    07. inside 在里面              putside 在外面
+    08. next to 紧挨着
+    09. near 附近
+    10. beside 在旁边
+```
 
 
 
@@ -89,17 +91,13 @@
 **五个时态**
 
 1. 一般现在时
-
-  （表示现在的情况或状态；表示经常性，习惯性或反复发生的动作或状态；表示客观真理,事实）
-
-
-   动词原形或者+s
-
+```
+    表示现在的情况或状态；表示经常性，习惯性或反复发生的动作或状态；表示客观真理，事实
+    动词原形或者+s
+```
 2. 一般过去时
-
-  （动作发生在过去。 yesterday; last year; just now; once） 
-
-   动词+ed; go-went; see-saw
+```
+    
 
 3. 一般将来时
 
