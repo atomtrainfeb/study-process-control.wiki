@@ -1,3 +1,5 @@
+
+[001.txt](https://github.com/user-attachments/files/19722920/001.txt)
 ## A School Science Fair
 
 ## It was a special day in September at our school. Everyone was excited because it was time for the annual science fair. My class had been working hard for weeks, and I decided to make a project about inventions. "This will be fun!" I told my dad, who helped me build a model of a famous invention—a bicycle with lights.
