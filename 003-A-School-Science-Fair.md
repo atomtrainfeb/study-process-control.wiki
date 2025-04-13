@@ -1,5 +1,5 @@
 
-[001.txt](https://github.com/user-attachments/files/19722920/001.txt)
+
 ## A School Science Fair
 
 ## It was a special day in September at our school. Everyone was excited because it was time for the annual science fair. My class had been working hard for weeks, and I decided to make a project about inventions. "This will be fun!" I told my dad, who helped me build a model of a famous invention—a bicycle with lights.
@@ -23,3 +23,5 @@
 ## Later, we cleaned up. I washed my hands and put away my coat and purse. "Let’s check the results," said Sam. We found out that my invention won sixth place, and Lily’s bird project came in nineteenth out of thirty. "Not bad!" I said.
 
 ## As we left, I thought about how much I learned. Science isn’t just about books—it’s about creativity, like making something new or trading ideas with friends. "Next year, let’s make something even better," I told Sam. "Right!" he answered, and we both laughed.
+
+[001.txt](https://github.com/user-attachments/files/19722920/001.txt)
