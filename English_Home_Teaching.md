@@ -38,31 +38,31 @@
 
 1. in+ 年，月，季节，早，中，晚
 ```
-    （in 2024,  in November,  in autumn）
+    in 2024,  in November,  in autumn
 ```
 2. on+ 在具体某一天, 星期， 有修饰词的某一个早/中/晚
 ```
-     (on Monday,on a cold morning)
+    on Monday,on a cold morning
 ```
 3. at+ 点钟前，或者固定搭配
 ``` 
-     (at 7pm,at night)
+    at 7pm,at night
 ```
 4. before/after+ 时间段或时间点，意为“在......之前/后”
 ```
-    （before two o'clock,after 3 days)
+    before two o'clock,after 3 days
 ```
 5. during+ 时间段,意为“在......期间”
 ```
-    （during my childhood)
+    during my childhood
 ```
 6. for+ 时间段，意为“持续多久”，通常用于完成时
 ```
-    （for ten years)
+    for ten years
 ```
 7. since+ 时间点，意为“自从......"，常用于完成时
 ```
-    （siance 1995)
+    siance 1995
 ```
 **地点介词**
 ```
@@ -83,10 +83,6 @@
     09. near 附近
     10. beside 在旁边
 ```
-
-
-
-
 
 **五个时态**
 
