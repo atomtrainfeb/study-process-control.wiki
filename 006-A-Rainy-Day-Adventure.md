@@ -19,3 +19,4 @@
 ## Before bed, we served tea in the kitchen. "This is better than any expensive machine," Mom said, pouring it carefully. Lily yawned and said, "I’m tired, but it was fun." I nodded, thinking about how we turned a rainy day into something special.
 
 ## The next morning, the sun was out. "Let’s swim at the lake!" I suggested. Mom smiled and said, "We should wait until summer." But I knew, from this experience, that any day could be an adventure if we used our imagination. "Next time, let’s invite our friends from Canada," I said, and everyone agreed.
+[004.txt](https://github.com/user-attachments/files/19723002/004.txt)
