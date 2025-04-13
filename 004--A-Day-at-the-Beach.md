@@ -21,3 +21,4 @@
 ## At home, I checked my e-mail and saw a message from Lisa. "Today was the best!" it said. I smiled, thinking about how much progress we made in having fun. "From now on, let’s always go to the beach on Thursdays," I told my family. They agreed, and we planned to return next week.
 
 ## As I lay in bed, I thought about the day. The beach, the activities, the people—it was all perfect. "I miss it already," I mumbled, but I knew we’d be back soon. It was a day full of laughter, sun, and memories, and I couldn’t wait for the next adventure.
+[002.txt](https://github.com/user-attachments/files/19722998/002.txt)
