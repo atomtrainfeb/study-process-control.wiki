@@ -21,3 +21,4 @@
 ## By the end of the month, we felt like a big family—me, my aunt, my mother, Grandpa, and Max. "Life is better when we’re together," I said. My aunt smiled and said, "Let’s post a picture of Max on the Internet to share our story."
 
 ## We never lost Max again. Each time we visit Grandpa, Max stays close, and we all feel safe. "No more accidents," I promised, and Max wagged his tail as if to say, "Of course!"
+[003.txt](https://github.com/user-attachments/files/19723001/003.txt)
