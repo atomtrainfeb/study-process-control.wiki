@@ -122,7 +122,7 @@
     when只接短动作
     例句：It was raining when I got up.
     while只接长动作
-    例句：it was raining while I was reading book.
+    例句：It was raining while I was reading book.
 ```
 **主将从现**
 ```
