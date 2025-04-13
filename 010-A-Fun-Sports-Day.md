@@ -19,3 +19,4 @@
 ## As soon as the day ended, we gathered our things. "Give back the balls," Mr. Lee reminded us, and we did, one by one. Tom and I walked home, far from the school but close in spirit. "This was the best day," he said, and I agreed. We talked about how both the rain and sun made it special.
 
 ## That night, I wrote in my diary: "Today was impossible to forget. I felt strong, not poor or weak, and I’m ready for more days like this." I fell asleep, dreaming of balls flying through the air and friends cheering, knowing Sports Day was a true success.
+[008.txt](https://github.com/user-attachments/files/19723013/008.txt)
