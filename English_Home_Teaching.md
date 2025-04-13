@@ -114,8 +114,10 @@
 5. 过去进行时
 ```
     表示过去某一时刻或时间段在进行的动作
-    while只接长动作
     when只接短动作
+    例句：It was raining when I got up.
+    while只接长动作
+    例句：it was raining while I was reading book.
 ```
 **主将从现**
 ```
