@@ -24,3 +24,4 @@
 ## In the car, Tom asked, "Can we come back next term?" "Of course," Dad replied. "It’s certain we’ll return." I felt lucky to have such a fun day. By the time we got home, it was night, but we were still talking about the animals. "This was a success," Mom said, and we all agreed.
 
 ## That night, I wrote in my diary: "Today was hard but worth it. The zoo was filled with wonder, and I can’t wait to go again soon." I fell asleep, dreaming of horses and tigers, knowing we’d made memories to last a century.
+[006.txt](https://github.com/user-attachments/files/19723011/006.txt)
