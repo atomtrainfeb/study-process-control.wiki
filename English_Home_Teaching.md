@@ -2,28 +2,17 @@
 >  原始文档: [悠悠笔记.docx](https://github.com/user-attachments/files/19719699/default.docx)
 
 ## 语法
-
-* 人称代词
-1. 第一人称 我、我们  I  We   me, us
-
-   第二人称 你、你们  you   you
-
-   第三人称 她、他、它，他们、它们、她们 she he it, they  her, him, it, them
-
-2. 所有格 (......的)
-
+**人称代词**
+   - 第一人称 我 - I、me; 我们 - We, us
+   - 第二人称 你、你们  you   you
+   - 第三人称 她、他、它，他们、它们、她们 she he it, they  her, him, it, them
+**2. 所有格 (......的)**
    my, our
-
    your, your
-
    her, his, its, their
-
-3. 名词性所有格(=形容词+名词)
-
+**3. 名词性所有格(=形容词+名词)**
    mine, ours
-
    yours, yours
-
    hers, his, its, theirs
 
 * 时间介词
