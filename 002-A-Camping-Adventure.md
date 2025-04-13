@@ -21,3 +21,4 @@
 ## The next morning, we packed up. "I’m sorry we have to leave," I said, but I was also happy. We drove back, and as we passed the capital city, I looked at the map one last time. "Next time, let’s bring more people," my cousin suggested. "Maybe somebody from school?"
 
 ## I nodded. "That sounds like a plan." As we drove, I thought about how many memories we made—memories of the sea, the fields, and the fun times with my cousin. It was a trip none of us would ever forget.
+[000.txt](https://github.com/user-attachments/files/19722896/000.txt)
