@@ -3,20 +3,36 @@
 
 ## 语法
 **人称代词**
-  - 第一人称 我 - I、me; 我们 - We, us
-  - 第二人称 你 - you; 你们 - you 
-  - 第三人称 她 - she; 他 - he; 它 - it; 他们 - they
-
-1. 所有格 (......的)
-
-   my, our
-   your, your
-   her, his, its, their
-2. 名词性所有格(=形容词+名词)
-
-   mine, ours
-   yours, yours
-   hers, his, its, theirs
+1.  第一人称:
+```
+    我 - I、me;
+    我们 - We, us
+```
+2.  第二人称:
+```
+    你 - you;
+    你们 - you 
+```
+3.  第三人称:
+```
+    她 - she;
+    他 - he; 
+    它 - it; 
+    他们 - they
+```
+4. 所有格 (......的):
+```
+    my, our
+    your, your
+    her, his, its, their
+```
+5. 名词性所有格(=形容词+名词):
+```
+    mine, ours
+    yours, yours
+    hers, his, its, theirs
+```
+   
 
 **时间介词**
 
@@ -41,7 +57,6 @@
   （during my childhood)
 
 6. for+ 时间段，意为“持续多久”，通常用于完成时
-
   （for ten years)
 
 7. since+ 时间点，意为“自从......"，常用于完成时
