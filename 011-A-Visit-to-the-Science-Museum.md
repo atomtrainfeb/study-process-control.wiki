@@ -22,3 +22,4 @@
 ## Before leaving, we said goodbye to the museum staff. "Come back once more," they invited, and we promised we would. On the bus ride home, I sat with Jack. "Today was a success," he said, and I agreed. We talked about how science can change the world, and I felt lucky to be part of it.
 
 ## That afternoon, I hung my kite on my wall and wrote in my diary: "The museum was terrible to leave, but I’m used to learning new things now." I fell asleep, dreaming of rockets and robots, knowing this trip would stay with me forever.
+[009.txt](https://github.com/user-attachments/files/19723014/009.txt)
