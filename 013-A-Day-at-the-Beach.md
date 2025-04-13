@@ -20,3 +20,4 @@
 ## On the drive home, I fell asleep, dreaming of rabbits hopping on the sand and stars shining above. "What a wonderful day," I thought. The next morning, I woke up and realized I’d left my ring at the beach. "Oh no!" I cried, but Mom said, "Don’t worry. We’ll go back next season."
 
 ## That day taught me that the beach is a special place, full of fun and surprises. "The more we visit, the more we love it," Dad said, and I knew he was right. I can’t wait to go again soon!
+[011.txt](https://github.com/user-attachments/files/19723018/011.txt)
