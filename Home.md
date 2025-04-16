@@ -7,7 +7,7 @@
 
 ***
 
-**学习笔记：**
+**英文学习笔记：**
 * [【英语】-家教笔记整理(English_Home_Teaching)](https://github.com/atomtrainfeb/study-process-control/wiki/English_Home_Teaching)
 * [【英语】-音标学习笔记(English_Phonetic_Symbols)](https://github.com/atomtrainfeb/study-process-control/wiki/English_Phonetic_Symbols)
 * [【英语】-语法学习总结(English_Grammar)](https://github.com/atomtrainfeb/study-process-control/wiki/English_Grammar)
