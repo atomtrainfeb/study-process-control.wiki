@@ -1,6 +1,6 @@
 ![微信图片_20250412173329_5](https://github.com/user-attachments/assets/51854a85-38e3-4dfb-9da0-1f5a25d51a00)
 
-**每日CheckList:**
+**每日CHECK LIST:**
 ```
     1. 课间碎片时间任务安排完成情况检查
     2. 英语成文阅读（新1+旧2）(45分钟)
