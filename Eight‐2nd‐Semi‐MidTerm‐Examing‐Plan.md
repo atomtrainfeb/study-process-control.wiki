@@ -74,3 +74,6 @@
   - 代数和因式分解已经自然掌握。
 
 ---
+
+## 学校相关安排：
+![学校期中前一周周末作业布置](https://github.com/user-attachments/assets/ea824b9a-05dc-4e6e-8ae3-3873a53bdc17)
