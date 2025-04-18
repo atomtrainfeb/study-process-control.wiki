@@ -1,14 +1,6 @@
 ![微信图片_20250412173329_5](https://github.com/user-attachments/assets/51854a85-38e3-4dfb-9da0-1f5a25d51a00)
 
-**CHECK LIST:**
-```
-    1. 课间碎片时间任务安排完成情况检查
-    2. 英语成文阅读（新1+旧2）(45分钟)
-    3. 英语完型习题（新2+旧2），英语阅读习题（新1+旧1）(45分钟)
-    4. 全科作业及看板任务清理 (90分钟)
-    5. 当天学习情况回顾及问题梳理
-    6. 课间碎片时间任务安排 - 出小卡片
-```
+**[-> 检查项入口（CHECK LIST）](https://github.com/atomtrainfeb/study-process-control/wiki/Daily_Task_Check_List)**
 
 ***
 
