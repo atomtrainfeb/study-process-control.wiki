@@ -1,6 +1,6 @@
 ![微信图片_20250412173329_5](https://github.com/user-attachments/assets/51854a85-38e3-4dfb-9da0-1f5a25d51a00)
 
-**[-> 检查项入口（CHECK LIST）](https://github.com/atomtrainfeb/study-process-control/wiki/Daily_Task_Check_List)**
+**[-> 每日检查项及任务日志入口](https://github.com/atomtrainfeb/study-process-control/wiki/Daily_Task_Check_List)**
 
 ***
 
