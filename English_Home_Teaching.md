@@ -195,21 +195,39 @@
 助动词/疑问词提前
 例：Do you like coffee? / Where are you?
 ```
-2.被动语态
-```
-主语是动作的承受者
-例：The book was written by her.
-```
-3.倒装句
+2.倒装句
 ```
 强调或语法需要
 例：Never have I seen such beauty.
 ```
+**被动语态**
+
+1.语态结构：
+```
+主语 + be动词 + 过去分词 (+ by + 动作执行者)
+```
+2.一般现在时
+```
+am/is/are + 过去分词
+例：The room is cleaned daily.
+```
+3.一般过去时
+```
+was/were + 过去分词
+The window was broken.
+```
+4.现在进行时
+```
+am/is/are being + 过去分词
+The car is being repaired.
+```
+5.现在完成时
+```
+have/has been + 过去分词
+The report has been submitted.
+```
+
 备注:
 1. 单词和固定搭配和经典例题内容比较少，暂时不整理（20250414）
 
  
-
-
-
-
